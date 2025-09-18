@@ -1,0 +1,21 @@
+{
+  "name": "chamada-automatica",
+  "version": "1.0.0",
+  "main": "server.js",
+  "bin": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1",
+    "qrcode-terminal": "^0.12.0",
+    "react": "^18.1.0",
+    "whatsapp-web.js": "^1.34.1"
+  },
+  "description": ""
+}
